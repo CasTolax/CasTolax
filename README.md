@@ -6,7 +6,11 @@
 
 ## tech stack
 
-`C` · `C++` · `Python` · `Assembly` · `Linux` · `Digital Logic`
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat-square&logoColor=white)
 
 ---
 
