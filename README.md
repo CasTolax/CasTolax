@@ -33,4 +33,4 @@
 
 ---
 
-*"Merakımın sınırı zorladığım projeler."*
+*"Merakımın sınırını zorladığım projeler."*
