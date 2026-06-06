@@ -39,4 +39,4 @@
 
 ---
 
-*"Merakımın sınırı zorladığım projeler."*
+*" Daha fazla lazım... "*
