@@ -1,42 +1,60 @@
-# CasTolax
+<div align="center">
 
-> `building things close to the metal` — CPUs, kernels & bare-metal experiments
+# Hi, I'm CasTolax 👋
 
----
+### 🇹🇷 Independent Turkish Low-Level Software Developer
 
-## tech stack
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=E3242B&center=true&vCenter=true&width=500&lines=Low-level+%26+Systems+Programmer;C+%2F+C%2B%2B+%2F+Python+%2F+ASM;Linux+User" alt="Typing SVG" />
 
-![C](https://img.shields.io/badge/C-8B1A1A?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-8B1A1A?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-8B1A1A?style=flat-square&logo=python&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-8B1A1A?style=flat-square&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-8B1A1A?style=flat-square&logo=linux&logoColor=white)
+</div>
 
 ---
 
-## activity
+### 🧠 About Me
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CasTolax&theme=github-compact&color=8B1A1A&line=8B1A1A&point=8B1A1A&area=true&hide_border=true)
+- 🔧 I build things close to the metal — **C**, **C++** and **Assembly**
+- 🐍 I use **Python** for scripting and automation
+- 🐧 Daily driver: **Linux**
+- 📚 Always learning how things work under the hood
 
----
+<div align="center">
 
-## projects
+<img src="https://i.pinimg.com/originals/05/48/dd/0548dd4afa665874c0c568fe5c189bda.gif" width="400" alt="showcase gif" />
 
-| | project | description | lang |
-|--|---------|-------------|------|
-| <img src="https://img.shields.io/badge/-►-8B1A1A?style=flat-square" width="18"/> | [4-bit CPU](https://github.com/CasTolax/4-bit-CPU-project) | TÜBİTAK projesi. Sıfırdan tasarım. | hardware |
-| <img src="https://img.shields.io/badge/-►-8B1A1A?style=flat-square" width="18"/> | [8-bit CPU](https://github.com/CasTolax/8-BIT-CPU-project) | 8-bit mimarinin C ile inşası. | C |
-| <img src="https://img.shields.io/badge/-►-8B1A1A?style=flat-square" width="18"/> | [Epsilon Kernel](https://github.com/CasTolax/Epsilon) | Açık kaynak bilimsel çekirdek. | C |
-| <img src="https://img.shields.io/badge/-►-8B1A1A?style=flat-square" width="18"/> | [Home Server](https://github.com/CasTolax/Home_server_test) | Python API sunucu denemesi. | Python |
+</div>
 
 ---
 
-## stats
+### 🛠️ Tech Stack
 
-![repos](https://img.shields.io/badge/repos-15-8B1A1A?style=flat-square)
-![stars](https://img.shields.io/badge/stars-18-8B1A1A?style=flat-square)
-![cpu projects](https://img.shields.io/badge/cpu_projects-4%2B-8B1A1A?style=flat-square)
+<div align="center">
+
+![C](https://img.shields.io/badge/C-E3242B?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-E3242B?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-E3242B?style=for-the-badge&logo=python&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-E3242B?style=for-the-badge&logo=assemblyscript&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-E3242B?style=for-the-badge&logo=linux&logoColor=white)
+
+</div>
 
 ---
 
-*" Daha fazla lazım... "*
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=CasTolax&show_icons=true&theme=dark&title_color=E3242B&icon_color=E3242B&text_color=ffffff&bg_color=0d1117&border_color=E3242B" alt="GitHub Stats" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=CasTolax&theme=dark&background=0d1117&border=E3242B&stroke=E3242B&ring=E3242B&fire=E3242B&currStreakLabel=E3242B" alt="GitHub Streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CasTolax&layout=compact&theme=dark&title_color=E3242B&text_color=ffffff&bg_color=0d1117&border_color=E3242B" alt="Top Languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=CasTolax&color=E3242B&style=for-the-badge)
+
+</div>
